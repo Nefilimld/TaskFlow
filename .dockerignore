@@ -1,0 +1,15 @@
+node_modules
+.next
+out
+build
+.git
+.gitignore
+.env
+.env*.local
+storage/uploads/*
+!storage/uploads/.gitkeep
+docs/screenshots
+*.log
+*.tsbuildinfo
+.DS_Store
+Thumbs.db

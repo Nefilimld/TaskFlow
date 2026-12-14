@@ -1,0 +1,19 @@
+# Зависимости и сборка
+node_modules/
+.next/
+out/
+build/
+
+# Локальные переменные окружения
+.env
+.env*.local
+
+# Пользовательские загрузки
+storage/uploads/*
+!storage/uploads/.gitkeep
+
+# Служебные файлы
+*.tsbuildinfo
+next-env.d.ts
+.DS_Store
+Thumbs.db

@@ -1,0 +1,361 @@
+/* ==========================================================================
+   TaskFlow Design System Tokens — «Sunrise x Deep Navy»
+   Светлая поверхность Sunrise (:root) + Океанический Deep Navy ([data-surface="workspace"])
+   Источник: design-system/taskflow/MASTER.md
+   ========================================================================== */
+
+:root {
+  /* Светлая поверхность Sunrise (лендинг /) */
+  --color-background: #FFFFFF;
+  --color-surface-1: #FFFFFF;
+  --color-surface-2: #F4F7FC;
+  --color-surface-3: #E6EEF9;
+  --color-surface-glass: rgba(255, 255, 255, 0.82);
+
+  /* Границы и блики */
+  --color-border: #E2E8F0;
+  --color-border-strong: #CBD5E1;
+  --color-glass-highlight: rgba(255, 255, 255, 0.72);
+
+  /* Текст на светлой поверхности (без чисто чёрного) */
+  --color-foreground: #0F172A;
+  --color-secondary-foreground: #334155;
+  --color-muted-foreground: #64748B;
+  --color-subtle-foreground: #94A3B8;
+
+  /* Акцент (Cobalt Blue) */
+  --color-accent: #2563EB;
+  --color-accent-hover: #1D4ED8;
+  --color-accent-indicator: #38BDF8;
+  --color-accent-soft: #EFF6FF;
+  --color-accent-border: #BFDBFE;
+  --color-accent-foreground: #FFFFFF;
+
+  /* Фирменные градиенты Sunrise */
+  --gradient-sunrise: linear-gradient(148deg, #6BB9FF 0%, #2F78F2 48%, #154EC4 100%);
+  --gradient-sunrise-card: linear-gradient(155deg, #5BAEFF 0%, #2B72EA 54%, #154BBD 100%);
+  --gradient-sunrise-pill: linear-gradient(180deg, #55A6FF 0%, #1F67E7 100%);
+  --gradient-sunrise-wash: linear-gradient(180deg, #DBEAFE 0%, #FFFFFF 100%);
+
+  /* Приоритеты задач (Light) */
+  --color-priority-critical-bg: #FEF2F2;
+  --color-priority-critical-text: #B91C1C;
+  --color-priority-critical-border: #FECACA;
+
+  --color-priority-high-bg: #FFF7ED;
+  --color-priority-high-text: #C2410C;
+  --color-priority-high-border: #FED7AA;
+
+  --color-priority-medium-bg: #EFF6FF;
+  --color-priority-medium-text: #1D4ED8;
+  --color-priority-medium-border: #BFDBFE;
+
+  --color-priority-low-bg: #ECFDF5;
+  --color-priority-low-text: #047857;
+  --color-priority-low-border: #A7F3D0;
+
+  /* Статусы дедлайнов */
+  --color-due-overdue-bg: var(--color-priority-critical-bg);
+  --color-due-overdue-text: var(--color-priority-critical-text);
+  --color-due-overdue-border: var(--color-priority-critical-border);
+
+  --color-due-today-bg: var(--color-priority-high-bg);
+  --color-due-today-text: var(--color-priority-high-text);
+  --color-due-today-border: var(--color-priority-high-border);
+
+  --color-due-upcoming-bg: #F1F5F9;
+  --color-due-upcoming-text: #475569;
+  --color-due-upcoming-border: #E2E8F0;
+
+  --color-due-done-bg: var(--color-priority-low-bg);
+  --color-due-done-text: var(--color-priority-low-text);
+  --color-due-done-border: var(--color-priority-low-border);
+
+  /* Палитра графиков и проектов */
+  --color-chart-indigo: #5FA6F9;
+  --color-chart-sky: #38BDF8;
+  --color-chart-cobalt: #2563EB;
+  --color-chart-teal: #34D399;
+  --color-chart-amber: #F59E0B;
+  --color-chart-violet: #A78BFA;
+  --color-chart-crimson: #F87171;
+  --color-chart-grid: rgba(15, 23, 42, 0.08);
+  --color-chart-axis: #64748B;
+  --color-chart-axis-strong: #334155;
+  --color-backdrop: rgba(15, 23, 42, 0.36);
+
+  /* Типографика */
+  --font-sans: var(--font-onest), "Onest", system-ui, -apple-system, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), "JetBrains Mono", ui-monospace, monospace;
+
+  /* Геометрия компоновки */
+  --sidebar-width: 260px;
+  --sidebar-collapsed-width: 72px;
+  --header-height: 112px;
+  --column-width: 312px;
+  --drawer-width: 640px;
+
+  /* Шкала отступов */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+
+  /* Радиусы */
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 10px;
+  --radius-xl: 12px;
+  --radius-2xl: 16px;
+  --radius-3xl: 24px;
+  --radius-full: 9999px;
+
+  /* Тени для светлого полотна Sunrise */
+  --shadow-xs: 0 1px 2px rgba(15, 23, 42, 0.05);
+  --shadow-card: 0 2px 6px rgba(15, 23, 42, 0.05), 0 10px 24px rgba(15, 45, 110, 0.06);
+  --shadow-card-hover: 0 6px 16px rgba(15, 45, 110, 0.10), 0 16px 32px rgba(15, 45, 110, 0.08);
+  --shadow-panel: 0 18px 42px rgba(15, 23, 42, 0.14), 0 4px 12px rgba(15, 23, 42, 0.06);
+  --shadow-drag: 0 22px 48px rgba(7, 13, 24, 0.45), 0 4px 16px rgba(56, 189, 248, 0.18);
+  --shadow-sunrise-hero: 0 24px 60px rgba(21, 78, 196, 0.22), 0 4px 16px rgba(15, 23, 42, 0.06);
+  --shadow-sunrise-pill: 0 8px 20px rgba(31, 103, 231, 0.34), inset 0 1px 0 rgba(255, 255, 255, 0.38);
+  --shadow-glass-inset: inset 0 1px 0 rgba(255, 255, 255, 0.72);
+
+  /* Кривые движения (без ease-in для UI) */
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+
+  /* Длительности */
+  --duration-press: 130ms;
+  --duration-popover: 170ms;
+  --duration-select: 200ms;
+  --duration-drawer: 340ms;
+}
+
+/* ==========================================================================
+   Океанический Deep Navy для App Shell, Auth-формы, модалок и превью доски
+   ========================================================================== */
+
+[data-surface="workspace"] {
+  --color-background: #0A1424;
+  --color-sidebar: #070D18;
+  --color-header: rgba(11, 25, 45, 0.88);
+  --color-subheader: rgba(9, 21, 38, 0.84);
+  --color-column: #0E1C31;
+
+  --color-surface-1: #12233B;
+  --color-surface-2: #162B47;
+  --color-surface-3: #1D3556;
+  --color-surface-glass: rgba(11, 25, 45, 0.86);
+
+  --color-border: #1A2D47;
+  --color-border-strong: #274267;
+  --color-glass-highlight: rgba(255, 255, 255, 0.06);
+
+  --color-foreground: #F1F5F9;
+  --color-secondary-foreground: #CBD5E1;
+  --color-muted-foreground: #8BA0BC;
+  --color-subtle-foreground: #627896;
+
+  --color-accent: #5FA6F9;
+  --color-accent-hover: #7AB6FB;
+  --color-accent-indicator: #38BDF8;
+  --color-accent-soft: rgba(56, 189, 248, 0.14);
+  --color-accent-border: rgba(95, 166, 249, 0.34);
+  --color-accent-foreground: #071221;
+
+  --gradient-sidebar-active: linear-gradient(90deg, rgba(56, 189, 248, 0.16) 0%, rgba(14, 35, 63, 0) 100%);
+
+  /* Приоритеты задач (Dark translucent pills) */
+  --color-priority-critical-bg: rgba(239, 68, 68, 0.14);
+  --color-priority-critical-text: #FCA5A5;
+  --color-priority-critical-border: rgba(248, 113, 113, 0.28);
+
+  --color-priority-high-bg: rgba(249, 115, 22, 0.14);
+  --color-priority-high-text: #FDBA74;
+  --color-priority-high-border: rgba(251, 146, 60, 0.28);
+
+  --color-priority-medium-bg: rgba(96, 165, 250, 0.15);
+  --color-priority-medium-text: #93C5FD;
+  --color-priority-medium-border: rgba(96, 165, 250, 0.30);
+
+  --color-priority-low-bg: rgba(52, 211, 153, 0.14);
+  --color-priority-low-text: #6EE7B7;
+  --color-priority-low-border: rgba(52, 211, 153, 0.28);
+
+  /* Статусы дедлайнов в тёмной теме */
+  --color-due-upcoming-bg: #162B47;
+  --color-due-upcoming-text: #CBD5E1;
+  --color-due-upcoming-border: #243B5C;
+
+  /* Многослойные тени для Deep Navy */
+  --color-chart-grid: rgba(148, 163, 184, 0.12);
+  --color-chart-axis: #8DA0BC;
+  --color-chart-axis-strong: #CBD5E1;
+  --color-backdrop: rgba(4, 9, 20, 0.70);
+  --shadow-xs: 0 1px 2px rgba(4, 9, 18, 0.4);
+  --shadow-card: 0 2px 8px rgba(4, 9, 18, 0.34), inset 0 1px 0 rgba(255, 255, 255, 0.05);
+  --shadow-card-hover: 0 8px 22px rgba(4, 9, 18, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.09);
+  --shadow-panel: 0 20px 44px rgba(4, 9, 18, 0.65), 0 0 0 1px rgba(56, 189, 248, 0.08);
+  --shadow-glass-inset: inset 0 1px 0 rgba(255, 255, 255, 0.06);
+
+  color: var(--color-foreground);
+}
+
+/* ==========================================================================
+   Светлая рабочая тема (Taskmanly / Sunrise Light) для App Shell и порталов
+   ========================================================================== */
+
+html[data-workspace-theme="light"] [data-surface="workspace"]:not([data-theme-lock="dark"]),
+[data-surface="workspace"][data-workspace-theme="light"] {
+  --color-background: #F4F7FB;
+  --color-sidebar: #FFFFFF;
+  --color-header: rgba(255, 255, 255, 0.88);
+  --color-subheader: rgba(248, 250, 253, 0.90);
+  --color-column: #EDF2F8;
+
+  --color-surface-1: #FFFFFF;
+  --color-surface-2: #F1F5FA;
+  --color-surface-3: #E2EAF4;
+  --color-surface-glass: rgba(255, 255, 255, 0.92);
+
+  --color-border: #E2E8F0;
+  --color-border-strong: #CBD5E1;
+  --color-glass-highlight: rgba(255, 255, 255, 0.85);
+
+  --color-foreground: #0F172A;
+  --color-secondary-foreground: #334155;
+  --color-muted-foreground: #64748B;
+  --color-subtle-foreground: #94A3B8;
+
+  --color-accent: #2563EB;
+  --color-accent-hover: #1D4ED8;
+  --color-accent-indicator: #38BDF8;
+  --color-accent-soft: #EFF6FF;
+  --color-accent-border: #BFDBFE;
+  --color-accent-foreground: #FFFFFF;
+
+  --gradient-sidebar-active: linear-gradient(90deg, rgba(37, 99, 235, 0.11) 0%, rgba(239, 246, 255, 0) 100%);
+
+  --color-priority-critical-bg: #FEF2F2;
+  --color-priority-critical-text: #B91C1C;
+  --color-priority-critical-border: #FECACA;
+
+  --color-priority-high-bg: #FFF7ED;
+  --color-priority-high-text: #C2410C;
+  --color-priority-high-border: #FED7AA;
+
+  --color-priority-medium-bg: #EFF6FF;
+  --color-priority-medium-text: #1D4ED8;
+  --color-priority-medium-border: #BFDBFE;
+
+  --color-priority-low-bg: #ECFDF5;
+  --color-priority-low-text: #047857;
+  --color-priority-low-border: #A7F3D0;
+
+  --color-due-upcoming-bg: #F1F5F9;
+  --color-due-upcoming-text: #475569;
+  --color-due-upcoming-border: #E2E8F0;
+
+  --color-chart-grid: rgba(15, 23, 42, 0.08);
+  --color-chart-axis: #64748B;
+  --color-chart-axis-strong: #334155;
+  --color-backdrop: rgba(15, 23, 42, 0.36);
+
+  --shadow-xs: 0 1px 2px rgba(15, 23, 42, 0.05);
+  --shadow-card: 0 1px 3px rgba(15, 23, 42, 0.05), 0 6px 16px rgba(15, 45, 110, 0.04);
+  --shadow-card-hover: 0 6px 16px rgba(15, 45, 110, 0.10), 0 12px 24px rgba(15, 45, 110, 0.06);
+  --shadow-panel: 0 18px 40px rgba(15, 23, 42, 0.12), 0 2px 8px rgba(15, 23, 42, 0.05);
+  --shadow-drag: 0 20px 44px rgba(15, 45, 110, 0.22), 0 4px 12px rgba(37, 99, 235, 0.16);
+  --shadow-glass-inset: inset 0 1px 0 rgba(255, 255, 255, 0.85);
+
+  color: var(--color-foreground);
+}
+
+html[data-workspace-theme="light"] .workspace-ambient,
+[data-workspace-theme="light"].workspace-ambient {
+  background-color: var(--color-background);
+  background-image: radial-gradient(
+    ellipse 70% 42% at 50% 0%,
+    rgba(37, 99, 235, 0.06) 0%,
+    rgba(244, 247, 251, 0) 70%
+  );
+}
+
+/* ==========================================================================
+   Утилиты поверхностей, текстур и тактильной физики
+   ========================================================================== */
+
+.tactile-press {
+  transition: transform var(--duration-press) var(--ease-out);
+}
+
+.tactile-press:active {
+  transform: scale(0.97);
+}
+
+.surface-glass {
+  background: var(--color-surface-glass);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  box-shadow: var(--shadow-glass-inset);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.sunrise-dots {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.24) 1px, transparent 1px);
+  background-size: 16px 16px;
+}
+
+.workspace-ambient {
+  background-color: var(--color-background);
+  background-image: radial-gradient(
+    ellipse 72% 45% at 50% 0%,
+    rgba(37, 99, 235, 0.10) 0%,
+    rgba(10, 20, 36, 0) 70%
+  );
+}
+
+.card-interactive {
+  background-color: var(--color-surface-1);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-card);
+  transition:
+    transform var(--duration-select) var(--ease-out),
+    box-shadow var(--duration-select) var(--ease-out),
+    border-color var(--duration-select) var(--ease-out);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .card-interactive:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-card-hover);
+    border-color: var(--color-border-strong);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .tactile-press,
+  .card-interactive {
+    transition-duration: 1ms;
+  }
+
+  .tactile-press:active {
+    transform: none;
+  }
+
+  @media (hover: hover) and (pointer: fine) {
+    .card-interactive:hover {
+      transform: none;
+    }
+  }
+}
